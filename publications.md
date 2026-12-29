@@ -6,7 +6,7 @@ permalink: /publications/
 
 ## Academic
 
-- [Translation Analytics for Freelancers: II. Benchmarking Local LLMs for Confidential Translation Workflows](https://arxiv.org/abs/2605.31452) (2026)
+- [Translation Analytics for Freelancers: II. Benchmarking Local LLMs for Confidential Translation Workflows](https://aclanthology.org/2026.eamt-1.37/) (2026)
 - [Translation in the Wild](https://doi.org/10.3390/info16121077) (2025)
 - [Translation Analytics for Freelancers: I. Introduction, Data Preparation, Baseline Evaluations](https://aclanthology.org/2025.mtsummit-1.42/) (2025)
 - [The Boundaries of Meaning: A Case Study in Neural Machine Translation](https://doi.org/10.1080/0020174X.2022.2113429) (2022)
